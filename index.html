@@ -103,7 +103,8 @@ section{text-shadow:0 1px 10px #1a0f14}
   </div>
   <h3 class="h3">What time works for you?</h3>
   <div class="times" id="times"></div>
-  <button class="cta" id="go2" data-go="2" disabled>Confirm our date</button>
+  <button class="cta" id="go2" data-go="2" disabled>Confirm our date</button><br>
+  <button class="ghost" data-go="0">← Back</button>
 </section>
 
 <section id="s2">
@@ -114,7 +115,8 @@ section{text-shadow:0 1px 10px #1a0f14}
   <h2 class="wait">Venkatesh is waiting for you ❤️</h2>
   <p class="lede">Wear that smile. I’ll bring the rest.</p>
   <button class="cta" id="wa">Tell Venkatesh on WhatsApp</button><br>
-  <button class="ghost" data-go="3">See what I see when I think of you</button>
+  <button class="ghost" data-go="3">See what I see when I think of you</button><br>
+  <button class="ghost" data-go="1">← Back</button>
 </section>
 
 <section id="s3">
@@ -124,7 +126,7 @@ section{text-shadow:0 1px 10px #1a0f14}
   <div class="cards" id="cards"></div>
   <h2>See you Saturday, Shriti ❤️</h2>
   <p class="lede">Yours, Venkatesh</p>
-  <button class="ghost" data-go="1">Change the plan</button>
+  <button class="ghost" data-go="2">← Back</button> <button class="ghost" data-go="1">Change the plan</button>
 </section>
 
 <script>
@@ -157,7 +159,7 @@ TIMES.forEach(function(t){var b=document.createElement("button");b.className="ch
  $("times").appendChild(b)});
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function ticket(){$("ticket").innerHTML='<div class="row"><span>When</span><span>Saturday, 28 Nov</span></div><div class="row"><span>Time</span><span>'+esc(time)+'</span></div><div class="row"><span>Where</span><span>'+esc(place)+'</span></div><div class="row"><span>Dress code</span><span>Just you, glowing</span></div>'}
-$("wa").onclick=function(){var t="Hi Venkatesh! It’s Shriti ❤️ Candlelit dinner is on: Saturday, "+time+" at "+place+". See you there!";window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank")};
+$("wa").onclick=function(){var t="Hi Venkatesh! It’s Shriti ❤️ Candlelit dinner is on: Saturday, "+time+" at "+place+". See you there!";window.open("https://wa.me/918978010439?text="+encodeURIComponent(t),"_blank")};
 ORDER.forEach(function(k,i){var d=document.createElement("div");d.className="card";d.style.setProperty("--r",ROT[i]);
  d.innerHTML='<img alt="Shriti: '+CAPS[i]+'" src="'+IMGS[k]+'"><p>'+CAPS[i]+'</p>';$("cards").appendChild(d)});
 if(!matchMedia("(prefers-reduced-motion:reduce)").matches){for(var i=0;i<16;i++){var h=document.createElement("i");h.textContent=i%3?"❤":"✦";h.style.left=Math.random()*100+"%";h.style.fontSize=(10+Math.random()*16)+"px";h.style.animationDuration=(9+Math.random()*10)+"s";h.style.animationDelay=(-Math.random()*14)+"s";$("hearts").appendChild(h)}}
